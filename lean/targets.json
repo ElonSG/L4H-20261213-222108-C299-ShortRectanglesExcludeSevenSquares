@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "883bc154f37268d710cbb8ac191301c15c80994c99429bcef920642417b2c698",
-      "source": {
-        "revision": "4a7f64bd83b12d7ee27c8fd0274b4af254764cd0",
-        "path": "README.md",
-        "sha256": "ca37d036cc9537c7716174bc022b7f265b157d9236f03b45b41fd4cb51c0d7b8",
-        "authors": [
-          "Omer Tal"
-        ],
-        "locator": "Section 2.3, small heights and height eight, page 4",
-        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026."
-      },
       "reading": {
         "en": {
           "statement": "If the rectangle height is at most $8$ and differs from $7$, then every tiling with integer square sides at least $2$ excludes tiles of side length $7$.",
@@ -35,7 +23,43 @@
           "title": "无法容纳边长七方块的低矩形",
           "value": "这个几何限制处理必须使用七边长方块的分类中的低高度情形。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Below seven the tile cannot fit. At eight a vertical cross-section through it would leave total residual height one.",
+        "correspondence": {
+          "conclusion": "If the rectangle height is at most $8$ and differs from $7$, then every tiling with integer square sides at least $2$ excludes tiles of side length $7$.",
+          "correspondence": "This geometric restriction treats the narrow cases before the remaining required-square classification.",
+          "definitions": "A tiling is a finite set of axis-parallel squares with integer side lengths, contained in the rectangle. Each point of the half-open rectangle belongs to exactly one half-open square. The model allows real corner coordinates. Along any horizontal or vertical line avoiding tile vertices, successive tile widths or heights are integers, so the relevant tile coordinates are integers.",
+          "hypotheses": "Dimensions and allowed side lengths use the bounds written in the proposition.",
+          "reviewer": "site-review-pX4RcRHLm8c26L8EvorqXwnGmsVQ7oPOTRSz0eVE9Lw",
+          "scope": "Section 2.3, small heights and height eight, page 4",
+          "source_statement": "one unit"
+        },
+        "dependencies": "Lean natural and real arithmetic, Mathlib finite sets, and the tile coverage definitions in the file.",
+        "domains": "Natural-number dimensions and side lengths, real corner coordinates, and finite tilings.",
+        "evidence": {
+          "audit_sha256": "0f8f8c2aa83bda0a4e796277eac14e33c9f62d2ba83887fd27c6811a3476b093",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ca2788382875d3f268dfccb9f8da48516063cd612af92d79dda329e7b8edb6c9"
+        },
+        "nonvacuity": "An eight by eight square has a tiling by squares of side length two and satisfies the stated hypothesis.",
+        "preparer": "site-publication-4a7f64bd83b12d7ee27c8fd0274b4af254764cd0",
+        "reviewer": "site-review-pX4RcRHLm8c26L8EvorqXwnGmsVQ7oPOTRSz0eVE9Lw",
+        "source_sha256": "ca37d036cc9537c7716174bc022b7f265b157d9236f03b45b41fd4cb51c0d7b8",
+        "target_digest": "883bc154f37268d710cbb8ac191301c15c80994c99429bcef920642417b2c698"
+      },
+      "source": {
+        "authors": [
+          "Omer Tal"
+        ],
+        "locator": "Section 2.3, small heights and height eight, page 4",
+        "path": "README.md",
+        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026.",
+        "revision": "4a7f64bd83b12d7ee27c8fd0274b4af254764cd0",
+        "sha256": "ca37d036cc9537c7716174bc022b7f265b157d9236f03b45b41fd4cb51c0d7b8"
+      },
+      "state": "ready",
+      "target_digest": "883bc154f37268d710cbb8ac191301c15c80994c99429bcef920642417b2c698"
     }
   }
 }
