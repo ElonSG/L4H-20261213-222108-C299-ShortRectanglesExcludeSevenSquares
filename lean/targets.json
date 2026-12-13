@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human/L4H-20261213-222108-C299-ShortRectanglesExcludeSevenSquares",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "883bc154f37268d710cbb8ac191301c15c80994c99429bcef920642417b2c698",
+      "source": {
+        "revision": "4a7f64bd83b12d7ee27c8fd0274b4af254764cd0",
+        "path": "README.md",
+        "sha256": "ca37d036cc9537c7716174bc022b7f265b157d9236f03b45b41fd4cb51c0d7b8",
+        "authors": [
+          "Omer Tal"
+        ],
+        "locator": "Section 2.3, small heights and height eight, page 4",
+        "prior_credit": "Omer Tal, Which Integer Rectangles Require a Square of Side Length Seven, arXiv 2612.02855 version one, 1 December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "If the rectangle height is at most $8$ and differs from $7$, then every tiling with integer square sides at least $2$ excludes tiles of side length $7$.",
+          "title": "Short rectangles excluding a square of side length seven",
+          "value": "This geometric restriction treats the narrow cases before the remaining required-square classification."
+        },
+        "zh": {
+          "statement": "如果矩形高度至多为 $8$ 且不等于 $7$，则任何只用整数边长至少为 $2$ 的方块的铺砌都不会出现边长为 $7$ 的方块。",
+          "title": "无法容纳边长七方块的低矩形",
+          "value": "这个几何限制处理必须使用七边长方块的分类中的低高度情形。"
+        }
+      }
+    }
+  }
 }
