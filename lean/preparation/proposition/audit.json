@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "高七被排除，因为七乘七可用单个七方块。空矩形不会包含合法非空方块。",
+      "clause": "source-claim",
+      "conclusion": "任一出现的方块都不具有边长七，准确表达第2点3节起始的两个分支。",
+      "definitions": "边长为自然数。方块必须包含于矩形，且铺砌给出逐点唯一覆盖。",
+      "dependencies": "低于七时由包含约束直接排除。高八时穿过七方块的整条截线上无法填满余高一。",
+      "hypotheses": "高度至多八且排除七。合法铺砌的每个方块边长至少二，无宽度下界。",
+      "nonvacuity": "八乘八可由边长二的方块铺满，因此该高度允许合法铺砌但不含七。",
+      "quantifiers": "对高度宽度作自然数全称量化，再量化每种合法铺砌中的每个方块。",
+      "scope_and_credit": "固定稿第4页给出完整论证，目标保留任意宽度且未限制成正方形。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ca2788382875d3f268dfccb9f8da48516063cd612af92d79dda329e7b8edb6c9",
+  "repository": "lean4human/L4H-20261213-222108-C299-ShortRectanglesExcludeSevenSquares",
+  "reviewer_operation": "site-review-pX4RcRHLm8c26L8EvorqXwnGmsVQ7oPOTRSz0eVE9Lw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第4页直接从高度小于七的尺寸约束排除方块。高八时穿过七方块内部且避开各竖边作竖线，剩高一无法用边长至少二的方块填满。 已逐项核对固定版和 Lean 的量词、边界、覆盖及引用。",
+  "source_digest": "ca37d036cc9537c7716174bc022b7f265b157d9236f03b45b41fd4cb51c0d7b8",
+  "target_id": "proposition"
+}
